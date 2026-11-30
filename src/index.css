@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4F2A4A;
+  --color-on-primary: #FBF1DF;
+  --color-surface: #FBF1DF;
+  --color-on-surface: #4F2A4A;
+  --color-cream: #FBF1DF;
+  --color-cream-border: #E3D3BC;
+  --color-peach: #E9B193;
+  --color-peach-soft: #E8B197;
+  --color-peach-stitch: #B8856A;
+  --color-lavender: #CDBBE0;
+  --color-lavender-stitch: #9A8AAD;
+  --color-butter-yellow: #F2D898;
+  --color-blush-pink: #F4CFD0;
+  --color-tag-linen: #F1E4CE;
+  --color-tag-oat: #EDE3D0;
+  --color-tag-butter: #F2E3A5;
+  --color-wood-hoop: #C49A6C;
+  --color-wood-hoop-dark: #9A7449;
+  --color-input-bg: #EAE6DF;
+  --color-outline: #B3AA9A;
+  --color-outline-variant: #E3D3BC;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "Fraunces", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-label: "DM Sans", system-ui, sans-serif;
+
+  --radius-none: 0px;
+  --radius-sm: 3px;
+  --radius-DEFAULT: 4px;
+  --radius-md: 6px;
+  --radius-full: 9999px;
+
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --duration-state-change: 150ms;
+  --duration-surface-enter: 250ms;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5E9D3;
+    color: #4F2A4A;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.hanging-tag-shape {
+  clip-path: polygon(16px 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%, 0 16px);
+}
+
+.text-display-lg {
+  font-size: 36px;
+  line-height: 42px;
+  letter-spacing: 0.2px;
+  font-weight: 600;
+}
+
+.text-display-lg-mobile {
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: 0.2px;
+  font-weight: 600;
+}
+
+.text-headline-lg {
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+}
+
+.text-headline-sm {
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.text-title-sm {
+  font-size: 13px;
+  line-height: 17px;
+  letter-spacing: 0.2px;
+  font-weight: 600;
+}
+
+.text-body-md {
+  font-size: 13px;
+  line-height: 19px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.text-body-sm {
+  font-size: 12px;
+  line-height: 17px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.text-label-md {
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.8px;
+  font-weight: 700;
+}
+
+.text-label-sm {
+  font-size: 10px;
+  line-height: 13px;
+  letter-spacing: 0.6px;
+  font-weight: 700;
+}

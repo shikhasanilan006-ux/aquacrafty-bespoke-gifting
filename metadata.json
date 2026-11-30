@@ -1,0 +1,6 @@
+{
+  "name": "Aquracrafty — Gifting, Hampers & Bespoke Embroidery",
+  "description": "Handcrafted keepsake hampers, custom botanical embroidery hoops, satin ribbon wrapping, and handwritten note cards by Aquracrafty Artisan Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
